@@ -1,0 +1,11 @@
+torch
+torchvision
+timm
+albumentations
+opencv-python
+transformers
+pandas
+numpy
+pillow
+scipy
+tqdm

@@ -1,0 +1,51 @@
+{
+  "data_dir": "./open",
+  "rgb_ckpt_dir": "checkpoints",
+  "depth_ckpt_dir": "checkpoints_depth",
+  "video_ckpt_dir": "checkpoints_video",
+  "cache_dir": "submission\\tuning_cache",
+  "cache_tta_count": 4,
+  "best_params": {
+    "rgb_preset": "base",
+    "depth_preset": "light_sharpen",
+    "rgb_weights": [
+      0.2987430306462691,
+      0.15930519112758743,
+      0.5419517782261436
+    ],
+    "depth_weights": [
+      0.26349729587206905,
+      0.7115520908705333,
+      0.024950613257397662
+    ],
+    "use_video_branch": true,
+    "video_preset": "light_sharpen",
+    "video_weights": [
+      0.6427380692311748,
+      0.2094798376531603,
+      0.1477820931156649
+    ],
+    "color_video_weight": 0.49395888481009,
+    "disagreement_threshold": 0.37923525069693736,
+    "confidence_margin": 0.005609148452796614,
+    "stronger_weight": 0.9269774249616695,
+    "temperature": 0.2,
+    "use_extreme_push": false,
+    "low_threshold": 0.08086856818225795,
+    "high_threshold": 0.9397632139908703,
+    "low_value": 0.001,
+    "high_value": 1.0,
+    "use_final_push": false,
+    "final_low_threshold": 0.023552315324644992,
+    "final_high_threshold": 0.9811541668121414,
+    "use_uncertainty_squeeze": false,
+    "ambiguity_threshold": 0.030697991884701636,
+    "ambiguity_temperature": 0.9017774319702839,
+    "rescue_family": "depth_replace",
+    "rescue_diff_threshold": 0.27639253298188493,
+    "rescue_margin": 0.16924978862454032,
+    "rescue_ambiguity_threshold": 0.25,
+    "rescue_var_threshold": 0.007530300026845304,
+    "rescue_alpha": 0.22788460951258288
+  }
+}

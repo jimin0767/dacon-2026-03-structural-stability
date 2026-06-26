@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Competition data — download from Dacon, unzip to ./open/
+open/
+*.zip
+
+# Model checkpoints — retrain via reproduce.py (or download separately, ~206 MB each)
+checkpoints/
+checkpoints_depth/
+checkpoints_video/
+*.pth
+
+# Generated at runtime
+submission/
+tuning_cache/
+
+# OS
+.DS_Store
+Thumbs.db
